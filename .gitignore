@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Database data
+data/
+
+# Uploads (user content)
+wp-content/uploads/
+
+# SSL certificates (contain private key)
+nginx/ssl/
+
+# WordPress plugins — bundled in Docker image aleksandrsbelkins/wordpress-app:latest
+app/wp-content/plugins/
+
+# OS
+.DS_Store
+*.swp
